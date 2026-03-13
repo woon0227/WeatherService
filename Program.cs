@@ -29,3 +29,5 @@ app.UseHttpsRedirection();
 app.MapControllers();
 
 app.Run();
+// This makes the Program class visible to your Test project
+public partial class Program { }

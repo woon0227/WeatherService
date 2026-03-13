@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Woon&Wen\\desktop\\DirectAsia\\WeatherService\\WeatherService.csproj": {}
+    "C:\\DirectAsia\\WeatherService\\WeatherService.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Woon&Wen\\desktop\\DirectAsia\\WeatherService\\WeatherService.csproj": {
+    "C:\\DirectAsia\\WeatherService\\WeatherService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Woon&Wen\\desktop\\DirectAsia\\WeatherService\\WeatherService.csproj",
+        "projectUniqueName": "C:\\DirectAsia\\WeatherService\\WeatherService.csproj",
         "projectName": "WeatherService",
-        "projectPath": "C:\\Users\\Woon&Wen\\desktop\\DirectAsia\\WeatherService\\WeatherService.csproj",
+        "projectPath": "C:\\DirectAsia\\WeatherService\\WeatherService.csproj",
         "packagesPath": "C:\\Users\\Woon&Wen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Woon&Wen\\desktop\\DirectAsia\\WeatherService\\obj\\",
+        "outputPath": "C:\\DirectAsia\\WeatherService\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Woon&Wen\\AppData\\Roaming\\NuGet\\NuGet.Config",
